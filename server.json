@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.melangeyarns/patterns",
+  "title": "Mélange Yarns Patterns",
+  "description": "Find free knitting and crochet patterns by yarn and skill level. Read steps in seven languages.",
+  "version": "1.0.0",
+  "websiteUrl": "https://patterns.melangeyarns.com/",
+  "repository": {
+    "url": "https://github.com/rasat-io/melange-patterns-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://patterns.melangeyarns.com/mcp" }
+  ]
+}
