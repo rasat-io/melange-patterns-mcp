@@ -1,5 +1,7 @@
 # Mélange Yarns patterns for MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rasat-io-melange-patterns-mcp-d079d470/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rasat-io-melange-patterns-mcp-d079d470)
+
 Search [Mélange Yarns](https://melangeyarns.com/) knitting and crochet patterns from an MCP client. You can filter by the yarn you have, then read the instructions for a specific size. Browse the same [free pattern library](https://patterns.melangeyarns.com/) on the web.
 
 ## Connect
